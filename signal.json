@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "id": "pull_request-5768722508",
-  "updated_at": "2026-12-11T04:50:39Z",
+  "id": "pull_request_review-6293125938",
+  "updated_at": "2026-12-11T04:52:16Z",
   "repo": "ggjt1923/career-system-poc",
-  "event": "pull_request",
+  "event": "pull_request_review",
   "thread_number": 199,
-  "actor": "claude[bot]",
-  "url": "https://github.com/ggjt1923/career-system-poc/pull/199"
+  "actor": "jarvismuse1923",
+  "url": "https://github.com/ggjt1923/career-system-poc/pull/199#pullrequestreview-6293125938"
 }
