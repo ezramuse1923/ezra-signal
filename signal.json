@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "id": "pull_request-5788360238",
-  "updated_at": "2026-12-12T05:35:44Z",
+  "id": "issue_comment-7645529435",
+  "updated_at": "2026-12-12T05:36:30Z",
   "repo": "ggjt1923/job-search-tracker",
-  "event": "pull_request",
+  "event": "issue_comment",
   "thread_number": 25,
   "actor": "jarvismuse1923",
-  "url": "https://github.com/ggjt1923/job-search-tracker/pull/25"
+  "url": "https://github.com/ggjt1923/job-search-tracker/pull/25#issuecomment-7645529435"
 }
